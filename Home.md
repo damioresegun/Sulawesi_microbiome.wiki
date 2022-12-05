@@ -4,9 +4,9 @@ This NanoMetaPipe wiki is designed to work as a sort of manual which will take y
 It is important to note that while this pipeline automates a lot of commands, it cannot automate everything. The user is necessary to provide initial inputs, file locations, package/tools locations etc. Generally, once the configuration file is complete, the pipeline should go well, however if you want to tweak the script, the vast majority is written in python with some bash and R sub-scripts.
 # Table of Contents
 * [Installation](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Installation)
-	+ Individual downloads
-	+ Conda downloads
-	+ Databases
+	+ [Individual downloads](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Installation#individual-downloads)
+	+ [Conda downloads](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Installation#conda-downloads)
+	+ [Databases](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Installation#databases)
 - Script and Pipeline Preparation
 - Basecalling workflow
 - NanoMetaPipe Options
