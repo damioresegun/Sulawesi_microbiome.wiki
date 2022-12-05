@@ -8,7 +8,7 @@ It is important to note that while this pipeline automates a lot of commands, it
 	+ [Conda downloads](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Installation#conda-downloads)
 	+ [Databases](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Installation#databases)
 - [Complete Pipeline Flowchart](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Complete-Pipeline-Flowchart)
-- Script and Pipeline Preparation
+- [Script and Pipeline Preparation](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Script-and-Pipeline-Preparation)
 - Basecalling workflow
 - NanoMetaPipe Options
 - Data Preparation
