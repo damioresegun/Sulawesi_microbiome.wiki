@@ -1,5 +1,3 @@
-# Script and Pipeline Preparation
-
 - Open the `runMetaPipe.sh` script and enter the paths to the different files and directories indicated.
 ## Required Variables:
 - **NanoMetaPipe**: Enter the full path to where the main NanoMetaPipe python script. e.g. `path/to/NanoMetaPipe.py`
