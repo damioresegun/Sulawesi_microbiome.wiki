@@ -1,5 +1,5 @@
 - Open the `runMetaPipe.sh` script and enter the paths to the different files and directories indicated.
-## Required Variables:
+## Required Variables
 - **NanoMetaPipe**: Enter the full path to where the main NanoMetaPipe python script. e.g. `path/to/NanoMetaPipe.py`
 - **reference**: Enter the full path to host or contaminant reference genome e.g. `path/to/host_reference.fasta`
 - **basecalled**: Enter the full path to the folder holding basecalled reads e.g. `path/to/basecalled/pass`
@@ -12,7 +12,7 @@
 - **bracken**: Full path to installed kraken package e.g. `path/to/bracken_package/bracken`
 	- if bracken is installed via conda, enter: `bracken`
 - **ncbi_db**: Full path to the local NCBI *nt* database e.g. `/path/to/databases/ncbi`
-## Optional Variables:
+## Optional Variables
 Several optional variables are available in the full options of the `NanoMetaPipe.py` script. See [[NanoMetaPipe Options]] for these. 
 Some of these additional variables have been added to the `runMetaPipe.sh` script. You can add additional variables as you see fit and adding these variables to the `run` command of the `runMetaPipe.sh` script.
 - **threads**: Number of threads to use e.g `32`
