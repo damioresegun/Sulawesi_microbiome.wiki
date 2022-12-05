@@ -1,5 +1,5 @@
 ```mermaid
-flowchart LR
+flowchart TD
 subgraph Basecalling -- NanoMetaBasecall
 	direction TB
 	a[/Reads/] 
