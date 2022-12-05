@@ -10,7 +10,7 @@ It is important to note that while this pipeline automates a lot of commands, it
 - [Complete Pipeline Flowchart](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Complete-Pipeline-Flowchart)
 - [Script and Pipeline Preparation](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Script-and-Pipeline-Preparation)
 - [Basecalling workflow](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Basecalling-workflow)
-- NanoMetaPipe Options
+- [NanoMetaPipe Options](https://github.com/damioresegun/Sulawesi_microbiome/wiki/NanoMetaPipe-Options)
 - Data Preparation
 	- Demultiplexing
 	- Adapter Removal and Filtering
