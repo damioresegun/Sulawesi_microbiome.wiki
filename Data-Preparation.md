@@ -32,6 +32,28 @@ linkStyle 7 stroke: #ff0000
 linkStyle 8 stroke: #008000
 linkStyle 9 stroke: #008000
 ```
+- The script checks the user inputs to determine which steps of the pipeline to use
+- Check are done for:
+	- If the user wants to create a transcriptome
+		- If so, check if appropriate reads are provided
+			- If not provided, stop the script and ask the user to provide reads
+		- If not created, does the use provide a previously generated transcriptome
+			- If so, continue the script
+			- If not, stop the script and ask the use to provide the transcriptome
+	- If the use provides appropriate references (DNA and/or cDNA)
+		- If so, proceed
+		- If not, stop the script and ask the user to provide the necessary reference genomes/transcriptomes
+	- If the use chooses to make a transcriptome, does the user also provide adapters?
+		- If so, proceed
+		- If not, stop the script and ask the user to add the adapters
+	- If the the entry file is the appropriate sequence type
+	- If all checks are passed
+- Additionally, checks are done to determine the demultiplexer choice given by the user
+	- Where the user chooses `qcat`, the sequencing kit is checked. If the kit provided is `NBD104`, `NBD103/` is also added
+	- Where `guppy` is the chosen demultiplexer, `SQK` and `EXP` are added to the sequencing kit and expansion kit respectively
+- Checks are also done to determine if the user wants to carry out filtering
+	- If so, checks are done for the length and quality threshold provided
+	- Checks are also done for the Bracken length thresholds which must be at least the length of the length filters provided by the user
 ## Demultiplexing and Filtering
 ```mermaid
 flowchart LR
