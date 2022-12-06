@@ -49,7 +49,10 @@ subgraph Functions in Preprocessing.py
 	p3[cdna_filter: calls filt_qc \nto filter DNA \nand format output]
 	p4[filt_qc: do filtering \nusing Nanofilt]
 	p5[run_QC: QCs reads \nwith NanoStat, \nNanoQC and FastQC]
-	end
+end
+subgraph Functions in Tools.py
+	t2[zipFiles: zips files]
+end
 d1 --> d2
 d2 --> d3
 d3 --> d4
@@ -63,6 +66,7 @@ p3 -.-> d3
 p5 -.-> d5
 p4 --> p2
 p4 --> p3
+t2 -.-> d2
 linkStyle 0 stroke: #008000
 linkStyle 1 stroke: #008000
 linkStyle 2 stroke: #008000
