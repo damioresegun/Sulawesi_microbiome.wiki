@@ -4,7 +4,7 @@ The basecalling script `NanoMetaBasecall.py` is separate from the main pipeline 
 flowchart LR
 	a[/Reads/] 
 	a1[Guppy basecaller]
-	a2{"High or Super accuracy model?"}
+	a2{High or Super accuracy model?}
 	a3[\Basecalled reads\]
 a --> a1
 a1 --> a2
