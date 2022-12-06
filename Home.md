@@ -11,9 +11,9 @@ It is important to note that while this pipeline automates a lot of commands, it
 - [Script and Pipeline Preparation](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Script-and-Pipeline-Preparation)
 - [Basecalling workflow](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Basecalling-workflow)
 - [NanoMetaPipe Options](https://github.com/damioresegun/Sulawesi_microbiome/wiki/NanoMetaPipe-Options)
-* Data Preparation
+* [Data Preparation](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Data-Preparation)
 	+ [Pre-Checks](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Data-Preparation#pre-checks)
-	+ [Demultiplexing and Filtering](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Data-Preparation#pre-checks)
+	+ [Demultiplexing and Filtering](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Data-Preparation#demultiplexing-and-filtering)
 - Decontamination
 - De-novo genome assembly
 - Taxonomic Classification
