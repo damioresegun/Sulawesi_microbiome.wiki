@@ -32,7 +32,7 @@ linkStyle 7 stroke: #ff0000
 linkStyle 8 stroke: #008000
 linkStyle 9 stroke: #008000
 ```
-## Demultiplexing
+## Demultiplexing and Filtering
 ```mermaid
 flowchart LR
 subgraph Demultiplexing and Filtering
@@ -77,4 +77,3 @@ linkStyle 10 stroke: magenta
 linkStyle 11 stroke: #9bddff
 linkStyle 12 stroke: #9bddff
 ```
-## Adapter Removal and Filtering
