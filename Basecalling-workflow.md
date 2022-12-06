@@ -6,12 +6,15 @@ flowchart LR
 	a1[Guppy basecaller]
 	a2{High or Super accuracy model?}
 	a3[\Basecalled reads\]
+a4[To demulplexing workflow]
 a --> a1
 a1 --> a2
 a2 --> a3
+a3 --> a4
 linkStyle 0 stroke: #adff2f
 linkStyle 1 stroke: #adff2f
 linkStyle 2 stroke: #adff2f
+linkStyle 3 stroke: #adff2f
 ```
 ## Required Arguments
 - **`-p`** or **`--program`**: Full path to the guppy_basecaller e.g. path/to/ont_guppy_v6.0.1/bin/guppy_basecaller program or if the bin folder is in the PATH just use guppy_baseller. Default: guppy_basecaller
