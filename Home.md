@@ -14,7 +14,7 @@ It is important to note that while this pipeline automates a lot of commands, it
 * [Data Preparation](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Data-Preparation)
 	+ [Pre-Checks](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Data-Preparation#pre-checks)
 	+ [Demultiplexing and Filtering](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Data-Preparation#demultiplexing-and-filtering)
-- Decontamination
+- Decontamination(https://github.com/damioresegun/Sulawesi_microbiome/wiki/Decontamination)
 - De-novo genome assembly
 - Taxonomic Classification
 	- Reads
