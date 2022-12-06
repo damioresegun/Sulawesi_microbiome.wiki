@@ -33,5 +33,25 @@ linkStyle 8 stroke: #008000
 linkStyle 9 stroke: #008000
 ```
 ## Demultiplexing
-dada
+```mermaid
+flowchart LR
+d1[Demultiplex \nbasecalled reads] 
+d2[(Zipped \ndemultiplexed \nreads)]
+d3[Filter for \nlength and \nquality]
+d4[Rename files]
+d5[(Filtered \ndemultiplexed \nreads)]
+d6[AssemblyStats \nand FastQC \noutputs]
+d1 --> d2
+d2 --> d3
+d3 --> d4
+d4 --> d5
+d2 -...-> d6
+d5 -...-> d6
+linkStyle 0 stroke: #008000
+linkStyle 1 stroke: #008000
+linkStyle 2 stroke: #008000
+linkStyle 3 stroke: #008000
+linkStyle 4 stroke: #008000
+linkStyle 5 stroke: #008000
+```
 ## Adapter Removal and Filtering
