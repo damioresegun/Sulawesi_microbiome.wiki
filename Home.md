@@ -16,13 +16,10 @@ It is important to note that while this pipeline automates a lot of commands, it
 	+ [Demultiplexing and Filtering](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Data-Preparation#demultiplexing-and-filtering)
 - [Decontamination](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Decontamination)
 - [De novo assembly](https://github.com/damioresegun/Sulawesi_microbiome/wiki/De-Novo-Assembly)
-- Taxonomic Classification
+- [Taxonomic Classification](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Taxonomic-Classification)
 	- Reads
-	- Metagenome Assemblies 
-- Quality Assessment
-	- QUAST
-	- Assembly-stats
-- Secondary Pipeline -- Microbiome Analysis
+	- Assemblies 
+- [Secondary Pipeline -- Microbiome Analysis](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Microbiome-Analysis)
 	- Known Issue
-- Secondary Pipeline -- Classification confirmation
-- FAQ
+- [Secondary Pipeline -- Classification confirmation](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Classification-confirmation)
+- [FAQ](https://github.com/damioresegun/Sulawesi_microbiome/wiki/FAQ)
