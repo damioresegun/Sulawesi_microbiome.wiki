@@ -35,23 +35,46 @@ linkStyle 9 stroke: #008000
 ## Demultiplexing
 ```mermaid
 flowchart LR
-d1[Demultiplex \nbasecalled reads] 
-d2[(Zipped \ndemultiplexed \nreads)]
-d3[Filter for \nlength and \nquality]
-d4[Rename files]
-d5[(Filtered \ndemultiplexed \nreads)]
-d6[AssemblyStats \nand FastQC \noutputs]
+subgraph Demultiplexing and Filtering
+	d1[Demultiplex \nbasecalled reads] 
+	d2[(Zipped \ndemultiplexed \nreads)]
+	d3[Filter for \nlength and \nquality]
+	d4[Rename files]
+	d5[(Filtered \ndemultiplexed \nreads)]
+	d6[AssemblyStats \nand FastQC \noutputs]
+end
+subgraph Functions in Preprocessing.py
+	p1[demultip: do \ndemultiplexing]
+	p2[dna_filter: calls filt_qc \nto filter DNA \nand format output]
+	p3[cdna_filter: calls filt_qc \nto filter DNA \nand format output]
+	p4[filt_qc: do filtering \nusing Nanofilt]
+	p5[run_QC: QCs reads \nwith NanoStat, \nNanoQC and FastQC]
+	end
 d1 --> d2
 d2 --> d3
 d3 --> d4
 d4 --> d5
 d2 -...-> d6
 d5 -...-> d6
+p1 -.-> d1
+p5 -.-> d2
+p2 -.-> d3
+p3 -.-> d3
+p5 -.-> d5
+p4 --> p2
+p4 --> p3
 linkStyle 0 stroke: #008000
 linkStyle 1 stroke: #008000
 linkStyle 2 stroke: #008000
 linkStyle 3 stroke: #008000
 linkStyle 4 stroke: #008000
 linkStyle 5 stroke: #008000
+linkStyle 6 stroke: #ff6600
+linkStyle 7 stroke: magenta
+linkStyle 8 stroke: #1e90ff
+linkStyle 9 stroke: #996600
+linkStyle 10 stroke: magenta
+linkStyle 11 stroke: #9bddff
+linkStyle 12 stroke: #9bddff
 ```
 ## Adapter Removal and Filtering
