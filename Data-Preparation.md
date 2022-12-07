@@ -1,4 +1,5 @@
 This page will take you through the different scripts and functions that covers initial parsing, demultiplexing and adapter removal from the basecalled Nanopore reads.
+**IMPORTANT: Apart from the initial configuration file (runMetaPipe.sh), the user does not need to do any other changes in the package scripts. The descriptions below are to act as a breakdown of what is happening at major steps and what functions/tools/commands are being used!**
 ## Pre-Checks
 ```mermaid
 flowchart LR
@@ -103,3 +104,36 @@ linkStyle 10 stroke: magenta
 linkStyle 11 stroke: #9bddff
 linkStyle 12 stroke: #9bddff
 ```
+### Demultiplexing
+- Demultiplexing is carried out via a function that is housed in the `Preprocessing.py` script
+- The function takes in the path to the newly created demultiplexed folder, the path to the `basecalled` reads, the choice of `demultiplexer`, the number of `threads` and the `sequencing kit` used
+- Qcat is the default demultiplexer due to the guppy choice also requiring a GPU
+- The outputs of demultiplexing are multiple files named `barcodeXX.fastq` with the XX representing the different barcode numbers
+- **IMPORTANT: The outputs folder will contain more than the barcodes which you used. This is due to the manner with which barcodes are identified by qcat and guppy. Essentially, if the algorithm is unable to confidently determine a barcode, it is placed in the none.fastq. In almost all cases of demultiplexing, output files for barcodes which were not used will be produced. This is due to a somewhat low percentage chance of the barcode you used being extended and recognised as another barcode. An example of this is the use of barcodes 03 and barcode 04. These two barcodes will be the largest files and contain the largest number of demultiplexed reads. However, there will also be a large 'none.fastq' and other barcode files e.g. barcode 01, barcode 02, barcode 05 etc., which would contain a very small number of files**
+- Example commands for demultiplexing are
+```bash
+# example demultiplexing command for qcat
+cat path/to/basecalled/reads | qcat -b path/to/output --detect-middle -t threads --trim -k sequencing_kit
+# example demultiplexing command for guppy
+guppy_barcoder -i path/to/basecalled/reads -s path/to/output --barcode-kits sequencing_kit -r -q 0 -t threads --compress-fastq -x auto --detect_mid_strand_barcodes --trim_barcodes --trim_adapters
+```
+- For more information on what these options do for both qcat and guppy, please look in their documentation
+### Quality Control
+- These are multiple steps that is called with the `runQC` function in the main `NanoMetaPipe.py` script. However, the `runQC` function itself is housed in the `Preprocessing.py` script. 
+- The `runQC` function carries out basic quality checks of the input data using NanoQC, NanoStat and FastQC.
+- The outputs are saved in the generated `Stats` folder
+- Example commands are:
+```bash
+# example command for NanoStat
+NanoStat --fastq path/to/demultiplexed/barcodeXX.fastq.gz --outdir path/to/output/Stats/barcodeXX -n barcodeXX.txt
+# example command for nanoQC
+nanoQC -o path/to/output/Stats/barcodeXX path/to/demultiplexed/barcodeXX.fastq.gz
+# example command for fastqc
+fastqc -t threads -o path/to/output/Stats/barcodeXX path/to/demultiplexed/barcodeXX.fastq.gz
+```
+### Filtering
+- Where the user chooses to carry out filtering, depending on the sequence type, filtering is carried out using the `dna_filter` and/or `cdna_filter` functions. Both are also in the `Preprocessing.py` script
+- Both functions take in the isolate name, the path to the demultiplexed reads, the barcodes used, the output directory, filter length threshold, filter quality, the path to the stats directory, the number of threads and the path to the scripts folder of the NanoMetaPipe package
+	- *Again note that this is done automatically by the script!*
+- If the user chooses not to carry out filtering the demultiplexed FASTQ files are moved to a script-generated folder: `Filter_Demultiplexed_Reads`
+- Either way, the filtered reads are ready to proceed for decontamination
