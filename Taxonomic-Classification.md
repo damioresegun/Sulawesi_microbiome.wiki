@@ -68,7 +68,9 @@ kreport2krona.py -r path/to/output/Kraken/bracken_KrakenReport.txt -o path/to/ou
 ktImportText path/to/output/Kraken/bracken_KrakenReport.krona -o path/to/output/Kraken/bracken_KrakenReport.html
 ```
 - The generated HTML file can be opened in a browser to view the taxonomic classification of the community. 
-- Example output of the HTML file is:![[Pasted image 20221004154727.png]]
+- Example output of the HTML file is:
+![Pasted image 20221004154727](https://user-images.githubusercontent.com/33520829/206268639-5a0fecc2-e00a-4113-aa00-f6fb55cb2536.png)
+
 ## Quick tip on how it works
 Reads or metagenomes are taxonomically classified using kraken2 and bracken re-estimation. Kraken2 can be carried out using all complete genomes on RefSeq from bacteria, archaea, viruses, protozoa, eukaryota, plasmid and fungi organisms. A user-derived threshold of hit groups are required to place a read into a specific taxa. A hit group is a group of overlapping kmers which match the database at a given taxa. The constituent overlapping kmers of a group must share a common minimizer (i.e. a kmer of a group of kmers). Bracken re-estimates the classification done by kraken to provide a more accurate representation of the number of reads that support a particular classification. Due to how kraken works, not all reads will be classified down to a species level -- even if other reads are able to be classified as such. Bracken is able to then accurately estimate where the reads which are the phylum (or similar) levels would be at the genus or species level. This is done using a combination of statistical methods, the kraken outputs and the sequence database. However, for each species/genus re-estimation done by bracken, at least 10 or more reads must support the re-estimation. 
 The outputs of kraken/bracken were then visualised using krona and converted into an html file for interaction and exploration. 
