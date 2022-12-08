@@ -20,7 +20,7 @@ conda create -n metagenomics_env
 # activate the environment
 conda activate metagenomics_env
 # install the packages
-mamba install -c conda-forge -c bioconda assembly-stats bcftools bedtools biom-format blast biopython blast bowtie2 bracken bwa bwa-mem2 fastool fastqc flye jellyfish kraken2 krakentools krona minimap2 nanofilt nanoplot nanoqc ont-fast5-api pigz pip porechop python qcat quast racon samtools sra-tools trimmomatic trinity
+mamba install -c conda-forge -c bioconda assembly-stats bcftools bedtools biom-format blast biopython blast bowtie2 bracken bwa bwa-mem2 fastool fastqc flye jellyfish kraken2 krakentools kraken-biom krona minimap2 nanofilt nanoplot nanoqc ont-fast5-api pigz pip porechop python qcat quast racon samtools sra-tools trimmomatic trinity
 # After installation, run additional steps to update taxonomies
 ktUpdateTaxonomy.sh
 ```
