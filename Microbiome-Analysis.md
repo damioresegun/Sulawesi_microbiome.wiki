@@ -184,12 +184,12 @@ kraken-biom path/to/PulseFGR/MicrobiomeAnalysis/BiomFiles/Reads/*.txt -o path/to
 ## Outputs
 Here are some examples of outputs that can be generated from this workflow. 
 
-#### Abundance the entire dataset in the imported BIOM File
+### Abundance of the entire dataset in the imported BIOM File
 ![All_Dataset_Abundance_Location](https://user-images.githubusercontent.com/33520829/206512087-c836b490-c925-421b-9df3-aee79de6eb64.png)
 	*Legend: Plot of the abundance of all identified taxa within an imported BIOM file. Taxa are coloured based on the location information provided in the sample metadata file. The y-axes could not be rendered large enough to delineate individual names of taxa. Further agglomeration (or filtration) must be done for further clarification*
-#### Top 40 abundant taxa in the imported BIOM file
+### Top 40 abundant taxa in the imported BIOM file
 ![Top40_AllData_Abundance_Location](https://user-images.githubusercontent.com/33520829/206512222-c31242f4-0a6e-4fef-a71c-ff4ed07380f0.png)
-#### Prevalence vs Isolate read count of all taxa 
+### Prevalence vs Isolate read count of all taxa 
 ![Prevalence_TotalAbundance](https://user-images.githubusercontent.com/33520829/206512277-92db7bcf-bf8a-413f-95ae-6ec02079b0d9.png)
-#### Prevalence vs Isolate read count after removing low prevalence taxa
+### Prevalence vs Isolate read count after removing low prevalence taxa
 ![Filtered_Prevalence_TotalAbundance](https://user-images.githubusercontent.com/33520829/206512380-d2d7f30d-1af7-43ff-aefc-3df6bec02a35.png)
