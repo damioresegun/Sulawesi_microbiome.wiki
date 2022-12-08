@@ -27,5 +27,6 @@ It is important to note that while this pipeline automates a lot of commands, it
 	+ [Quick tips](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Taxonomic-Classification#quick-tip-on-how-it-works)
 - [Secondary Pipeline -- Microbiome Analysis](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Microbiome-Analysis)
 	- [Conversion to BIOM](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Microbiome-Analysis#conversion-to-biom)
+- [Sample Metadata](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Microbiome-Analysis#sample-metadata)
 - [Secondary Pipeline -- Classification confirmation](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Classification-confirmation)
 - [FAQ](https://github.com/damioresegun/Sulawesi_microbiome/wiki/FAQ)
