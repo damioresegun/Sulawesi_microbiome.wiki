@@ -1,10 +1,3 @@
----
-title: Frequently Asked Questions
-aliases: Wiki_FAQ
-tags: [NanoMetaPipe/Wiki MacKenzie Metagenomics Documentation/Wiki Github Wiki/FAQ JCS_Project/Wiki JCS_Project/Documentation]
-created: 15-Dec-2022
-updated: 15-Dec-2022
----
 ### 0. I have an issue. How can I report it?
 Please open an 'issue' and detail the problem you are having. Please provide information on:
 - What section of the pipeline (basecalling, genome assembly, classification, alignment, microbiome analysis, taxonomic classification)
