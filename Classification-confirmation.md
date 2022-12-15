@@ -4,7 +4,7 @@ Importantly, this secondary workflow was constructed and tested using small subu
 ```mermaid
 flowchart LR
 subgraph PreChecks
-direction TB
+direction LR
 a{User: run or create?}
 a1[run]
 a2[create]
@@ -58,7 +58,7 @@ linkStyle 15 stroke: #adff2f
 linkStyle 16 stroke: #adff2f
 linkStyle 17 stroke: #adff2f
 subgraph Run Mode
-direction TB
+direction LR
 r1[align reads to HMM]
 r1a[index HMM profile]
 r1b[align reads to indexed HMM profile]
@@ -122,6 +122,7 @@ linkStyle 36 stroke: #008000
 linkStyle 37 stroke: #996600
 linkStyle 38 stroke: #996600
 subgraph Create Mode
+direction LR
 c1[Download Candidate Sequences]
 c1a[[DownloadedCandidates.fasta]]
 c1b{File empty?}
