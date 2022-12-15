@@ -1,7 +1,170 @@
 This is another optional secondary pipeline that is to be carried out after the completion of the `NanoMetaPipe` main pipeline. As previously stated, the main pipeline concludes in the taxonomic classification by kraken2 and subsequent generation of a visual interactive chart. To confirm the classification determined by Kraken2, a secondary confirmatory workflow using a hidden markov model (HMM) profile was developed. 
 Importantly, this secondary workflow was constructed and tested using small subunit rRNA however, it should fundamentally work for other sequences that can be targeted using a HMM approach. Other similar sequence targets could include things like the merozoite surface protein (MSP) or other species/genus specific targets. 
 ## Workflow
-To come.
+```mermaid
+flowchart TD
+subgraph PreChecks
+direction TB
+a{User: run or create?}
+a1[run]
+a2[create]
+a2a{candidates file provided?}
+a2a2[end]
+a1a{hmm profile provided?}
+a1b[end]
+a1a1{profile indexed?}
+a1a1a[delete indexes]
+a3[continue]
+a4{zipped inputs?}
+a4a[unzip]
+a5{FASTQ input?}
+a5a[convert to FASTA]
+a6[start analysis]
+end
+a --> a1
+a --> a2
+a1 --> a1a
+a1a --yes--> a1a1
+a1a --no--> a1b
+a1a1 --yes--> a1a1a
+a1a1 --no--> a3
+a2 --> a2a
+a2a --yes--> a3
+a2a --no--> a2a2
+a1a1a --> a3
+a3 --> a4
+a4 --yes--> a4a
+a4a --> a6
+a4 --no-->a5
+a5 --yes--> a5a
+a5a --> a6
+a5 --no--> a6
+linkStyle 0 stroke: #adff2f
+linkStyle 1 stroke: #adff2f
+linkStyle 2 stroke: #adff2f
+linkStyle 3 stroke: #adff2f
+linkStyle 4 stroke: red
+linkStyle 5 stroke: #adff2f
+linkStyle 6 stroke: #adff2f
+linkStyle 7 stroke: #adff2f
+linkStyle 8 stroke: #adff2f
+linkStyle 9 stroke: red
+linkStyle 10 stroke: #adff2f
+linkStyle 11 stroke: #adff2f
+linkStyle 12 stroke: #adff2f
+linkStyle 13 stroke: #adff2f
+linkStyle 14 stroke: #adff2f
+linkStyle 15 stroke: #adff2f
+linkStyle 16 stroke: #adff2f
+linkStyle 17 stroke: #adff2f
+subgraph Run Mode
+direction TB
+r1[align reads to HMM]
+r1a[index HMM profile]
+r1b[align reads to indexed HMM profile]
+r1c[Output]
+r1d[[RawMatches.txt]]
+r1e[[PerSequenceMatches.txt]]
+r1f[[Short_PerHit.txt]]
+r2[extracted aligned reads]
+r2a[extract aligned readIDs]
+r2b[extract full read sequence]
+rbc[[IsolateID_SSU_reads.fasta]]
+r3[search against SILVA database]
+r3a{reads de-replicated?}
+r3a1[de-replicate reads]
+r3b{database de-replicated?}
+r3b1[de-replicate database]
+r4[search reads against database]
+r5[[VSEARCH_clusters.tab]]
+r6[[VSEARCH_BLAST_alignedReads.txt]]
+a6 --> r1
+r1 --> r1a
+r1a --> r1b
+r1b --> r1c
+r1c -.-> r1d
+r1c -.-> r1e
+r1c -.-> r1f
+r1e --> r2
+r2 --> r2a
+r2a --> r2b
+r2b -.-> rbc
+rbc --> r3
+r3 --> r3a
+r3a --yes--> r3b
+r3a --no--> r3a1
+r3a1 --> r3b
+r3b --yes--> r4
+r3b --no--> r3b1
+r3b1 --> r4
+r4 -.-> r5
+r4 -.-> r6
+end
+linkStyle 18 stroke: #008000
+linkStyle 19 stroke: #008000
+linkStyle 20 stroke: #008000
+linkStyle 21 stroke: #008000
+linkStyle 22 stroke: #996600
+linkStyle 23 stroke: #996600
+linkStyle 24 stroke: #996600
+linkStyle 25 stroke: #008000
+linkStyle 26 stroke: #008000
+linkStyle 27 stroke: #008000
+linkStyle 28 stroke: #008000
+linkStyle 29 stroke: #008000
+linkStyle 30 stroke: #008000
+linkStyle 31 stroke: #008000
+linkStyle 32 stroke: #008000
+linkStyle 33 stroke: #008000
+linkStyle 34 stroke: #008000
+linkStyle 35 stroke: #008000
+linkStyle 36 stroke: #008000
+linkStyle 37 stroke: #996600
+linkStyle 38 stroke: #996600
+subgraph Create Mode
+c1[Download Candidate Sequences]
+c1a[[DownloadedCandidates.fasta]]
+c1b{File empty?}
+c1b1[Alert user. End]
+c1b2[Continue]
+c2[Multiple sequence alignment]
+c2a[Align candidate sequences with eachother]
+c2a1[[my_prefix_candidates_aligned.aln]]
+c2b[remove poorly aligned regions]
+c2b1[[my_prefix_candidates_aligned_clean.fasta]]
+c3[Construct HMM profile]
+c3a[[my_prefix.hmm]]
+c4[Pass HMM profile to the 'run mode' workflow]
+a6 --> c1
+c1 -.-> c1a
+c1a --> c1b
+c1b --yes--> c1b1
+c1b --no--> c1b2
+c1b2 --> c2
+c2 --> c2a
+c2a -.-> c2a1
+c2a1 --> c2b
+c2b -.-> c2b1
+c2b1 --> c3
+c3 -.-> c3a
+c3a --> c4
+c4 --> r1
+end
+linkStyle 39 stroke: #008000
+linkStyle 40 stroke: #996600
+linkStyle 41 stroke: #008000
+linkStyle 42 stroke: #008000
+linkStyle 43 stroke: #008000
+linkStyle 44 stroke: #008000
+linkStyle 45 stroke: #008000
+linkStyle 46 stroke: #996600
+linkStyle 47 stroke: #008000
+linkStyle 48 stroke: #996600
+linkStyle 49 stroke: #008000
+linkStyle 50 stroke: #996600
+linkStyle 51 stroke: #008000
+linkStyle 52 stroke: #008000
+```
 ## Arguments
 ### Required arguments
 - **`-f`** or **`--fasta`**: Full path to the your query fasta file. These are reads to be mapped against the provided/generated HMM profile. Example: `path/to/Unaligned_reads.fasta`
