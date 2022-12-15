@@ -2,7 +2,7 @@ This is another optional secondary pipeline that is to be carried out after the 
 Importantly, this secondary workflow was constructed and tested using small subunit rRNA however, it should fundamentally work for other sequences that can be targeted using a HMM approach. Other similar sequence targets could include things like the merozoite surface protein (MSP) or other species/genus specific targets. 
 ## Workflow
 ```mermaid
-flowchart LR
+flowchart TD
 subgraph PreChecks
 direction LR
 a{User: run or create?}
