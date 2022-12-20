@@ -12,6 +12,8 @@ Firstly install `mamba` into your conda-base:
 # install mamba
 conda install mamba -n base -c conda-forge
 ```
+### Easy Install
+To make it easy for you, I have included a yaml file for easy conda installation.
 ### NanoMetaPipe
 To install the most up-to-date versions of the tools described in the [[NanoMetaPipe Overview]], do the following:
 ```bash
