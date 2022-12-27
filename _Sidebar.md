@@ -1,2 +1,7 @@
 * [**Home**](https://github.com/damioresegun/Sulawesi_microbiome/wiki)
- + [Overview](https://github.com/damioresegun/Sulawesi_microbiome/wiki#overview)
+  + [Overview](https://github.com/damioresegun/Sulawesi_microbiome/wiki#overview)
+  + [Table of Contents](https://github.com/damioresegun/Sulawesi_microbiome/wiki#table-of-contents)
+- [**Complete Pipeline Flowchart**](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Classification-confirmation)
+* [**Script and Pipeline Preparation](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Script-and-Pipeline-Preparation)
+  + [Required Variables](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Script-and-Pipeline-Preparation#required-variables)
+  + [Optional Variables](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Script-and-Pipeline-Preparation#optional-variables)
