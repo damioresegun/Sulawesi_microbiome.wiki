@@ -13,9 +13,36 @@ Firstly install `mamba` into your conda-base:
 conda install mamba -n base -c conda-forge
 ```
 ### Easy Install
-To make it easy for you, I have included a yaml file for easy conda installation.
+The easiest means of installation involves the use of YAML files containing the exact conda environments used in the development of this package. The three YAML files are:
+- [NanoMetaPipe.yaml](https://github.com/damioresegun/Sulawesi_microbiome/blob/main/NanoMetaPipe.yaml)
+- [NanoMetaPipe_HMM.yaml](https://github.com/damioresegun/Sulawesi_microbiome/blob/main/NanoMetaPipe_HMM.yaml)
+The idea behind these is to allow you to carry out the analysis using the exact same environments that were used for develpoment, thereby reducing the chances of errors occuring due to software version compatibility. As such 'NanoMetaPipe.yaml' corresponds to the environment used for the main NanoMetaBasecall and NanoMetaPipe workflows; while, 'NanoMetaPipe_HMM.yaml' was used for the [classification confirmation](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Classification-confirmation) workflow. 
+To install these conda environments, **you must have installed conda!!!** (See above instructions). After this, use the commands below to install.
+```bash
+# create a conda environment for the NanoMetaPipe conda environment
+conda env create -f NanoMetaPipe.yaml
+# create a conda environment for the classification connfirmation conda environment
+conda env create -f NanoMetaPipe_HMM.yaml
+# create a conda environment for the Re conda environment
+conda env create -f NanoMetaPipe_R.yaml
+```
+**Be aware** that the names the conda environments will be saved under will **NOT** be the filenames of the YAML files. The names of the environments generated in this way will be:
+- NanoMetaPipe.yaml generates a conda environment named **nanometa_main**
+- NanoMetaPipe_HMM.yaml generates a conda environment named **nanometa_hmm**
+It is possible to change the names of the environment **before** you run the `conda env create` command above. To change the name of the environment before creation:
+- Open the YAML file
+- Change the name on the first line of the file. 
+```bash
+# example
+name: nanometa_main # original name in the YAML file
+name: metagenomics_env # new name of the conda environment
+```
+- save the file
+- run the `conda env create` command as shown above e.g. `conda env create -f NanoMetaPipe.yaml`.
+*Note that in this scenario, only the name of the conda environment that will be create is changed. Not the name of the YAML file. That remains the same* 
+
 ### NanoMetaPipe
-To install the most up-to-date versions of the tools described in the [[NanoMetaPipe Overview]], do the following:
+To install the most up-to-date versions of the tools described in the CSV file provided in [NanoMetaPipe Overview](https://github.com/damioresegun/Sulawesi_microbiome#installation), do the following:
 ```bash
 # create an environment for the main pipeline: NanoMetaPipe
 conda create -n metagenomics_env
