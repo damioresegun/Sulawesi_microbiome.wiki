@@ -31,4 +31,4 @@ It is important to note that while this pipeline automates a lot of commands, it
 	+ [How to run](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Microbiome-Analysis#how-to-run)
 	+ [Outputs](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Microbiome-Analysis#outputs)
 - [Secondary Pipeline -- Classification confirmation](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Classification-confirmation)
-- [FAQ](https://github.com/damioresegun/Sulawesi_microbiome/wiki/FAQ)
+- [FAQs](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Frequently-Asked-Questions)
