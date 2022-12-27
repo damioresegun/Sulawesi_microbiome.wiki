@@ -31,4 +31,4 @@
   + [To run](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Classification-confirmation#to-run)
   + [Explanation](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Classification-confirmation#explanation)
   + [Known Issue](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Classification-confirmation#known-issue)
-- [**Frequently Asked Questions**](https://github.com/damioresegun/Sulawesi_microbiome/wiki/FAQ)
+- [**Frequently Asked Questions**]https://github.com/damioresegun/Sulawesi_microbiome/wiki/Frequently-Asked-Questions
