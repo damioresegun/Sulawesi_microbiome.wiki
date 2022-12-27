@@ -5,3 +5,8 @@
 * [**Script and Pipeline Preparation**](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Script-and-Pipeline-Preparation)
   + [Required Variables](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Script-and-Pipeline-Preparation#required-variables)
   + [Optional Variables](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Script-and-Pipeline-Preparation#optional-variables)
+* [**Basecalling workflow**](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Basecalling-workflow)
+* [**NanoMetaPipe Options**](https://github.com/damioresegun/Sulawesi_microbiome/wiki/NanoMetaPipe-Options)
+* [**Data Preparation**](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Data-Preparation)
+  + [Pre-Checks](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Data-Preparation#pre-checks)
+  + [Demultiplexing and Filtering](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Data-Preparation#demultiplexing-and-filtering)
