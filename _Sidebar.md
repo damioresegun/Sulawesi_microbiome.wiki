@@ -18,7 +18,7 @@
   + [Kraken](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Taxonomic-Classification#kraken)
   + [Bracken](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Taxonomic-Classification#bracken)
   + [Visualisation](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Taxonomic-Classification#visualisation)
-  + [Quick tips](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Taxonomic-Classification#quick-tips)
+  + [Quick tips](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Taxonomic-Classification#quick-tip-on-how-it-works)
 * [**Secondary Pipeline -- Microbiome Analysis**](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Microbiome-Analysis)
   + [Conversion to BIOM](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Microbiome-Analysis#conversion-to-biom)
   + [Sample Metadata](https://github.com/damioresegun/Sulawesi_microbiome/wiki/Microbiome-Analysis#sample-metadata)
